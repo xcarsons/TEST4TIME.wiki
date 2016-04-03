@@ -1,4 +1,4 @@
-84 hours total
+87 hours total
 
 1/13
 - .5 hours spent researching Test 4 Time. 
@@ -113,3 +113,5 @@
 
 4/3
 - 3 hours working with intentservice, found that kernel stops kill app function on specific pid's. Now rerouting to the test4time app. figuring out how to have service restart itself when the main test4time activity has been killed.
+
+- 3 hours working with group, merging their files into the new Android Gradle project. Updated checking of list to check and uncheck all applications. Needed to implement deprecated methods for part of intentservice to function on older android devices. Service stays running when Test4Time application is killed.
