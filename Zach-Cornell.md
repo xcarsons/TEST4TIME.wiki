@@ -1,6 +1,6 @@
 ---
 **Total Time**  
-54.5 hours  
+63.5 hours  
 ---  
 **1/13/16**  
 
@@ -120,7 +120,7 @@ Spent about 1 hour going over swift with the group.
 
 **4/1/16**  
 
-1 hour spent meeting with Tim discussing progress.  
+2 hours spent meeting with Tim discussing progress.  
 
 **4/3/16**  
 
