@@ -1,7 +1,7 @@
 ## Log for Caleb Stevenson
 ---
 
-##### Total: 58 hours
+##### Total: 60 hours
 ---
 
 * 1/13/16
@@ -99,6 +99,10 @@
 * 3/31/16
     * 3 hours = 6:00pm - 9:00pm
         * Worked with group organizing what tasks are done and planning ahead. Also fixed merge issues.
+
+* 4/01/16
+    * 2 hours = 11:00am - 1:00pm
+        * Met with client to discuss progress and next goals. Client offered feedback and suggestions on the layout and how the layout of the app works.
 
 * 4/03/16
     * 3 hours = 4:30pm - 7:30pm
