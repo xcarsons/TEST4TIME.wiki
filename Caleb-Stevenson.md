@@ -1,7 +1,7 @@
 ## Log for Caleb Stevenson
 ---
 
-##### Total: 52 hours
+##### Total: 58 hours
 ---
 
 * 1/13/16
@@ -95,3 +95,11 @@
 * 3/22/16
     * 2.5 hours = 9:30pm - 12:00am
         * Working on Milestone 2
+
+* 3/31/16
+    * 3 hours = 6:00pm - 9:00pm
+        * Worked with group organizing what tasks are done and planning ahead. Also fixed merge issues.
+
+* 4/03/16
+    * 3 hours = 4:30pm - 7:30pm
+        * Met with group to work on the different components of the application. I worked on creating a parent menu to view blocked apps and to add new users. Layout still needs to display users and add users.
