@@ -1,7 +1,7 @@
 ## Log for Caleb Stevenson
 ---
 
-##### Total: 60 hours
+##### Total: 64 hours
 ---
 
 * 1/13/16
@@ -107,3 +107,7 @@
 * 4/03/16
     * 3 hours = 4:30pm - 7:30pm
         * Met with group to work on the different components of the application. I worked on creating a parent menu to view blocked apps and to add new users. Layout still needs to display users and add users.
+
+* 4/04/16
+    * 4 hours = 4:30pm - 6:30pm, 10:00pm - 12:00am
+        * Worked on the parent menu, mainly for the "add child" dialog. Layout changes to the custom dialog. Still need to actually update the user list.
