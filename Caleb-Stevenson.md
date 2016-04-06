@@ -1,7 +1,7 @@
 ## Log for Caleb Stevenson
 ---
 
-##### Total: 64 hours
+##### Total: 68.5 hours
 ---
 
 * 1/13/16
@@ -111,3 +111,7 @@
 * 4/04/16
     * 4 hours = 4:30pm - 6:30pm, 10:00pm - 12:00am
         * Worked on the parent menu, mainly for the "add child" dialog. Layout changes to the custom dialog. Still need to actually update the user list.
+
+* 4/05/16
+    * 4.5 hours = 6:00pm - 9:30pm, 10:30m - 11:30pm
+        * Worked with the group on the Design Document 2, parent menu "add child" dialog, and blocking apps on different android versions.
