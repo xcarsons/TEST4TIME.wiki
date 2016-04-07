@@ -1,6 +1,6 @@
 ---
 **Total Time**  
-63.5 hours  
+71.5 hours  
 ---  
 **1/13/16**  
 
@@ -124,4 +124,12 @@ Spent about 1 hour going over swift with the group.
 
 **4/3/16**  
 
-5 hours spent working on project and attempting to get Main Menu done.
+5 hours spent working on project and attempting to get Main Menu done.  
+
+**4/5/16**  
+
+3 hours working on project with the group. Got a lot done for the main menu.  
+
+**4/6/16**  
+
+5 hours spent working on the main menu trying to get the list to populate and launch new intent.
