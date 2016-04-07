@@ -1,7 +1,7 @@
 ## Log for Caleb Stevenson
 ---
 
-##### Total: 68.5 hours
+##### Total: 73 hours
 ---
 
 * 1/13/16
@@ -115,3 +115,7 @@
 * 4/05/16
     * 4.5 hours = 6:00pm - 9:30pm, 10:30m - 11:30pm
         * Worked with the group on the Design Document 2, parent menu "add child" dialog, and blocking apps on different android versions.
+
+* 4/06/16
+    * 4.5 hours = 9:00pm - 11:30pm; 12:30am - 2:30am
+        * Worked on ParentMenu's "Add User" function. Mainly created new files to handle a RecyclerView and ListAdaptor for UserData instead of Applications. Connected the "Add User" data to the Database as well. UI needs to be cleaned.
