@@ -1,6 +1,6 @@
 ---
 **Total Time**  
-71.5 hours  
+76.5 hours  
 ---  
 **1/13/16**  
 
@@ -132,4 +132,13 @@ Spent about 1 hour going over swift with the group.
 
 **4/6/16**  
 
-5 hours spent working on the main menu trying to get the list to populate and launch new intent.
+5 hours spent working on the main menu trying to get the list to populate and launch new intent.  
+
+**4/7/16**  
+
+3 hours spent working on main menu. movement from page to page is now working.  
+
+**4/8/16**  
+
+2 hours spent meeting with Tim trying to iron out final details. Showed him a working product and let him take it home to see what he thinks.  
+
