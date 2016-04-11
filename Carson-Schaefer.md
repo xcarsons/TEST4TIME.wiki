@@ -1,4 +1,4 @@
-87 hours total
+104 hours total
 
 1/13
 - .5 hours spent researching Test 4 Time. 
@@ -115,3 +115,19 @@
 - 3 hours working with intentservice, found that kernel stops kill app function on specific pid's. Now rerouting to the test4time app. figuring out how to have service restart itself when the main test4time activity has been killed.
 
 - 3 hours working with group, merging their files into the new Android Gradle project. Updated checking of list to check and uncheck all applications. Needed to implement deprecated methods for part of intentservice to function on older android devices. Service stays running when Test4Time application is killed.
+
+4/4
+- 3 hours testing to make sure background service is constantly running. Creating redirection to test4time application.
+
+4/5
+- 5 hours met with group to work on design document. Also planned what we would have done by Friday to show client. Discovered that the background service could not access the correct information on android devices running 5.1.1+ . Figured out how to get the foreground activity through usage stats. Users needed to be redirected to devices settings in order to grant this permission. 
+
+4/6
+- 3 hours created new activity in the application. The user is redirected to this activity when they are attempting to access a "blocked" app. Here they can enter a pin and open the application or go to the main menu of test 4 time.
+
+4/7
+- 3 hours testing the application and connecting all the pieces to present to client.
+
+4/8
+- 2 hours met with client, discussed UI and other things that might be added to the functionality. Found out that his device ran on 4.4.1 but used android API 19 and not the set up min of 21. I quickly modified the code so he could use the application on his device. This made me a bit nervous (will there need to be different logic for each device..) 
+- 1 hour reading on how to check for device level
