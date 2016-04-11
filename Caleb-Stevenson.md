@@ -1,7 +1,7 @@
 ## Log for Caleb Stevenson
 ---
 
-##### Total: 73 hours
+##### Total: 78 hours
 ---
 
 * 1/13/16
@@ -119,3 +119,11 @@
 * 4/06/16
     * 4.5 hours = 9:00pm - 11:30pm; 12:30am - 2:30am
         * Worked on ParentMenu's "Add User" function. Mainly created new files to handle a RecyclerView and ListAdaptor for UserData instead of Applications. Connected the "Add User" data to the Database as well. UI needs to be cleaned.
+
+* 4/07/16
+    * 3 hours = 6:00pm - 9:00pm
+        * Worked on connecting the different pieces of the UI to show the client on 4/8. Also worked on the parent menu.
+
+* 4/08/16
+    * 2 hours = 11:00am - 1:00pm
+        * Met with client to show him a simple working product. Gave him the apk file to test for himself.
