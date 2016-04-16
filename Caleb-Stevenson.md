@@ -1,7 +1,7 @@
 ## Log for Caleb Stevenson
 ---
 
-##### Total: 83 hours
+##### Total: 85 hours
 ---
 
 * 1/13/16
@@ -135,3 +135,8 @@
 * 4/15/16
     * 2 hours = 11:00am - 1:00pm
         * Met with client to show current progress. Got some more feedback on the clean up steps for the product, and suggestions for presenting Test4Time on project day.
+    * 2 hours = 9:00pm - 11:00pm
+        * Updating mathquestion xml layout. Goals:
+            1. center the header bar -> items are centered. needs t4t icon. still needs work on providing enough width on small devices
+            2. center keypad buttons -> columns are now centered. heights need to be adjusted for small devices
+            3. question/answer text fields -> incomplete. need to center them, and also allow for large numbers
