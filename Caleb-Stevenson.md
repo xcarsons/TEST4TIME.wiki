@@ -1,7 +1,7 @@
 ## Log for Caleb Stevenson
 ---
 
-##### Total: 78 hours
+##### Total: 83 hours
 ---
 
 * 1/13/16
@@ -127,3 +127,11 @@
 * 4/08/16
     * 2 hours = 11:00am - 1:00pm
         * Met with client to show him a simple working product. Gave him the apk file to test for himself.
+
+* 4/12/16
+    * 3 hours = 5:00pm - 6:30pm; 9:30pm - 11:00pm
+        * Worked on the Milestone 3 document and presentation
+
+* 4/15/16
+    * 2 hours = 11:00am - 1:00pm
+        * Met with client to show current progress. Got some more feedback on the clean up steps for the product, and suggestions for presenting Test4Time on project day.
