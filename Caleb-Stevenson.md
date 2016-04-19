@@ -1,7 +1,7 @@
 ## Log for Caleb Stevenson
 ---
 
-##### Total: 85 hours
+##### Total: 89 hours
 ---
 
 * 1/13/16
@@ -140,3 +140,7 @@
             1. center the header bar -> items are centered. needs t4t icon. still needs work on providing enough width on small devices
             2. center keypad buttons -> columns are now centered. heights need to be adjusted for small devices
             3. question/answer text fields -> incomplete. need to center them, and also allow for large numbers
+
+* 4/18/16
+    * 4 hours = 10:00pm - 2:00am
+        * Updating mathquestion layout. Added icons for "play" and "backspace" with highlighting. Header and keypad sections are now centered. Still need to get "play" button to function.
