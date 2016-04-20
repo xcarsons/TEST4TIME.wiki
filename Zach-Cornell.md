@@ -1,6 +1,6 @@
 ---
 **Total Time**  
-76.5 hours  
+90.5 hours  
 ---  
 **1/13/16**  
 
@@ -153,4 +153,12 @@ Spent about 1 hour going over swift with the group.
 
 **4/14/16**  
 
+3 hours working on the main menu page and getting all of the changes ready for Tim  
 
+**4/15/16**  
+
+2 hours spent meeting with Tim  
+
+**4/17/16**  
+
+3 hours changing layout of main page. Tried to get individual boxes around user names.
