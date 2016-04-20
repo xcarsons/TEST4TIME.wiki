@@ -142,3 +142,15 @@ Spent about 1 hour going over swift with the group.
 
 2 hours spent meeting with Tim trying to iron out final details. Showed him a working product and let him take it home to see what he thinks.  
 
+**4/10/16**  
+
+3 hours spent working on the paper and getting the deliverables ready for the milestone presentation.  
+1 hour spent making the demo video for the presentation.  
+
+**4/12/16**  
+
+2 hours tidying up the milestone presentation.  
+
+**4/14/16**  
+
+
