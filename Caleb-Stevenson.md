@@ -1,7 +1,7 @@
 ## Log for Caleb Stevenson
 ---
 
-##### Total: 89 hours
+##### Total: 90.5 hours
 ---
 
 * 1/13/16
@@ -142,5 +142,5 @@
             3. question/answer text fields -> incomplete. need to center them, and also allow for large numbers
 
 * 4/18/16
-    * 4 hours = 10:00pm - 2:00am
+    * 5.5 hours = 10:00pm - 3:30am
         * Updating mathquestion layout. Added icons for "play" and "backspace" with highlighting. Header and keypad sections are now centered. Still need to get "play" button to function.
