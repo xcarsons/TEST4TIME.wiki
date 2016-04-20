@@ -1,7 +1,7 @@
 ## Log for Caleb Stevenson
 ---
 
-##### Total: 90.5 hours
+##### Total: 92.5 hours
 ---
 
 * 1/13/16
@@ -144,3 +144,7 @@
 * 4/18/16
     * 5.5 hours = 10:00pm - 3:30am
         * Updating mathquestion layout. Added icons for "play" and "backspace" with highlighting. Header and keypad sections are now centered. Still need to get "play" button to function.
+
+* 4/19/16
+    * 2 hours = 12:00am - 2:00am [side note: I know it's technically the 20th, but this is considered my 'day' of work on the 19th
+        * Updating parentmenu, main menu, and math questions view. Goal is to get an early version for Tim Wednesday (20th) morning for a demonstration he is doing.
