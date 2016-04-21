@@ -1,4 +1,4 @@
-104 hours total
+106 hours total
 
 1/13
 - .5 hours spent researching Test 4 Time. 
@@ -131,3 +131,6 @@
 4/8
 - 2 hours met with client, discussed UI and other things that might be added to the functionality. Found out that his device ran on 4.4.1 but used android API 19 and not the set up min of 21. I quickly modified the code so he could use the application on his device. This made me a bit nervous (will there need to be different logic for each device..) 
 - 1 hour reading on how to check for device level
+
+4/12
+- 2 hours worked on milestone presentation
