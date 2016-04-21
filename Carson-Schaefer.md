@@ -1,4 +1,4 @@
-106 hours total
+108 hours total
 
 1/13
 - .5 hours spent researching Test 4 Time. 
@@ -134,3 +134,6 @@
 
 4/12
 - 2 hours worked on milestone presentation
+
+4/15
+- 2 hours met with client to show progress and discuss modifications and plans moving forward
