@@ -1,4 +1,4 @@
-108 hours total
+118 hours total
 
 1/13
 - .5 hours spent researching Test 4 Time. 
@@ -137,3 +137,9 @@
 
 4/15
 - 2 hours met with client to show progress and discuss modifications and plans moving forward
+
+4/17
+- 3 hours bypassing the blocked apps on correct pin entry. research ways of keeping track of time to know when a user has ran out of time.
+
+4/20
+- 7 hours met with group, prepared application for presentation and correctly merge our projects. added functionality for timer. bug fixes. made sure views were updating correctly. added database api functionality.
