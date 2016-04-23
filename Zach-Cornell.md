@@ -1,6 +1,6 @@
 ---
 **Total Time**  
-90.5 hours  
+93.5 hours  
 ---  
 **1/13/16**  
 
@@ -161,4 +161,8 @@ Spent about 1 hour going over swift with the group.
 
 **4/17/16**  
 
-3 hours changing layout of main page. Tried to get individual boxes around user names.
+3 hours changing layout of main page. Tried to get individual boxes around user names.  
+
+**4/20/16**  
+
+3 hours meeting with the group fixing the UI problems and cleaning up the app for PCEC.
