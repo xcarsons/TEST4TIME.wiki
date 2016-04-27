@@ -165,4 +165,12 @@ Spent about 1 hour going over swift with the group.
 
 **4/20/16**  
 
-3 hours meeting with the group fixing the UI problems and cleaning up the app for PCEC.
+3 hours meeting with the group fixing the UI problems and cleaning up the app for PCEC.  
+
+**4/26/16**  
+
+4 hours spent finishing up presentation.  
+
+**4/27/16**  
+
+4 hours spent finishing up DVD and video.
